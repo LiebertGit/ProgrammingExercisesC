@@ -1,0 +1,21 @@
+# Build output / binaries
+bin/
+*.o
+*.out
+*.exe
+*.a
+*.so
+
+# Compiled challenge binaries (exact names; source files stay tracked)
+/challenges/11_image_segmentation/c11_image_segmentation
+/challenges/12_text_processor/textProcessor
+/challenges/13_generic_derivative/genericDerivative
+
+# Editor / OS
+.vscode/
+*.code-workspace
+*.swp
+.DS_Store
+
+# Temporary
+*.tmp
